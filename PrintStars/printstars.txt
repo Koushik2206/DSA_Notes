@@ -1,0 +1,64 @@
+Print stars in the following pattern
+
+1.
+*****
+*****
+*****
+*****
+*****
+
+//pseudo code for the above pattern
+for(i = 0; i < n; i++){
+    for (j = 0; j < n; j++){
+        System.out.print("*");
+    }
+     System.out.print("\n");
+}
+
+2.
+*
+**
+***
+****
+*****
+
+//pseudo code for the above pattern
+for(i = 0; i < n; i++){
+    for (j = 0; j <= i; j++){
+        System.out.print("*");
+    }
+    System.out.print("\n");
+}
+
+3.
+*****
+****
+***
+**
+*
+
+//pseudo code for the above pattern
+for (i = 0 ; i < n; i++){
+    for(int j = 0; j < n-i; j++){
+        System.out.print("*");
+    }
+    System.out.print("\n");
+}
+
+4.
+    *
+   **
+  ***
+ ****
+*****
+
+//pseudo code for the above pattern
+for (i = 1 ; i <= n; i++){
+    for(int j = 1; j <= n-i; j++){
+        System.out.print(" ");
+    }
+    for(j = 1; j <= i; j++){
+        System.out.print("*");
+    }
+    System.out.print("\n");
+}
